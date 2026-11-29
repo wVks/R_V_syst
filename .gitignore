@@ -2,3 +2,11 @@
 __pycache__/
 *.pyc
 .venv/
+
+/docs/defense/*
+!/docs/defense/presentation.pptx
+!/docs/defense/presentation.pdf
+/scripts/build_defense.py
+/scripts/check_defense.py
+/scripts/render_defense.py
+/scripts/requirements-defense.txt

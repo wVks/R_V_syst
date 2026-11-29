@@ -16,7 +16,5 @@ jobs:
         run: python3 scripts/capacity.py
       - name: Check document and diagram
         run: python3 scripts/check_document.py
-      - name: Check defence materials
-        run: python3 scripts/check_defense.py
       - name: Check whitespace
         run: git show --format= --check HEAD
