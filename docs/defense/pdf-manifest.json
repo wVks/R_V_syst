@@ -1,0 +1,28 @@
+{
+  "presentation.pdf": {
+    "pages": 10,
+    "sha256": "fbf7c60604e923fd32a62f79502b72785deca51a30f6b73c21675a55c7b45c5a",
+    "bytes": 149860,
+    "text_characters": 4968
+  },
+  "appendix.pdf": {
+    "pages": 4,
+    "sha256": "e3e4db125c4715dae4f7b81e9064a155c2a20cc8e339d2c693ab76ca5317a0e7",
+    "bytes": 128740,
+    "text_characters": 2243
+  },
+  "defense-guide.pdf": {
+    "pages": 13,
+    "sha256": "d3d581ae27a7cf85298e5e90330d7176cab32610a2ebfe585ec2b00c30c302d1",
+    "bytes": 214701,
+    "text_characters": 30572
+  },
+  "sources": {
+    "presentation.pptx": "9ebed5bdd709ecc2c00cd5cf5743e2dfc0f41c0461222d20e8935aa047479216",
+    "defense-guide.docx": "6e77105e0e8d5fa3d15674e6bd26dd74d936b9736194b20779392530e5780ddb",
+    "content.json": "08919079a60dc1d276398a328ad86cae92482db30678fbc78f3365a23a64f136",
+    "questions.md": "62f640eceb5422043469ce5d3f24e011fca049d37ed3ef9d986621eb9834efa5",
+    "rehearsal.md": "448399de973c22e0b757ab8a0f2a5f1686d88485bf60d1336db13c871754ed7d",
+    "speech.md": "5a2d590a3a1045d09fca18bfbeb871ea3acc403fbc6f61b5ac60c3e8f1b40098"
+  }
+}
